@@ -248,5 +248,6 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 ---
 
 <div align="center">
-<sub>Built with limited resources, unlimited curiosity.</sub>
+<sub>Built with limited resources, unlimited curiosity.</sub><br>
+<sub>Author: Muhammad Hamza Azeem (<a href="https://github.com/ZentaCros">@ZentaCros</a>)</sub>
 </div>
